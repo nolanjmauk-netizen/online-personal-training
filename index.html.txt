@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Personal Training</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Train Anywhere. Get Results.</h1>
+  <p>1-on-1 Online Personal Training & Coaching</p>
+  <a href="#contact" class="btn">Start Your Transformation</a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I’m a certified personal trainer helping busy people build strength,
+    lose fat, and stay consistent — all through online coaching.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Programs</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>1-on-1 Coaching</h3>
+      <p>Custom workouts, nutrition guidance, weekly check-ins.</p>
+    </div>
+    <div class="card">
+      <h3>Fat Loss Program</h3>
+      <p>Sustainable fat loss without extreme diets.</p>
+    </div>
+    <div class="card">
+      <h3>Muscle Building</h3>
+      <p>Structured training plans to build real muscle.</p>
+    </div>
+  </div>
+</section>
+
+<section id="benefits">
+  <h2>Why Online Training?</h2>
+  <ul>
+    <li>✔ Train anytime, anywhere</li>
+    <li>✔ Fully personalized plans</li>
+    <li>✔ Constant accountability</li>
+    <li>✔ No gym required</li>
+  </ul>
+</section>
+
+<section id="testimonials">
+  <h2>Client Results</h2>
+  <blockquote>
+    “I lost 12kg and feel stronger than ever. The accountability was a game changer.”
+    <span>— Alex</span>
+  </blockquote>
+</section>
+
+<section id="contact">
+  <h2>Get Started</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Goals"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="formMessage"></p>
+</section>
+
+<footer>
+  <p>© 2026 Online Personal Training</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
